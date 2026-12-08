@@ -1,4 +1,4 @@
-! Last modified: 2026-12-01 14:14:03 +0800
+! Last modified: 2026-12-08 12:41:24 +0800
 *://*.001553.cn/*
 *://*.003zuqiu.com/*
 *://*.005i.com/*
@@ -10152,7 +10152,6 @@
 *://*.taijimuye.com/*
 *://*.taijulianmeng.com/*
 *://*.tailwindcrowd.com/*
-*://*.taishengworld.com/*
 *://*.tajz5c.cn/*
 *://*.takecare.com.tw/*
 *://*.takedown.icu/*
@@ -13860,7 +13859,6 @@
 *://ub4.com/*
 *://ubuntubin.com/*
 *://ubuntuqa.com/*
-*://ukcarbulbs.com/*
 *://ukrmu.com/*
 *://unhn.le-marquisat.fr/*
 *://union-click.jd.com/*
@@ -14669,7 +14667,6 @@
 *://www.i5seo.com/*
 *://www.ib4banks.buzz/*  
 *://www.ibaobaoche.com/*  
-*://www.icangshu111.com/*
 *://www.icode9.com/*
 *://www.igarden365.com/*
 *://www.ihantian.com/*
@@ -15459,7 +15456,6 @@
 *://www.yzzhonglu.com/*  
 *://www.zai360.com/*  
 *://www.zakamarki.pl/*  
-*://www.zalou.cn/*
 *://www.zaojiance.net/*
 *://www.zazhi.com.cn/*
 *://www.zbkejia.net/*  

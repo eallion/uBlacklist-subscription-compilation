@@ -60123,7 +60123,6 @@ pytest>=7.0.0
 *://*.systemcity.cn/*
 *://*.szmall.com/*
 *://*.taijulianmeng.com/*
-*://*.taishengworld.com/*
 *://*.taobao49.com/*
 *://*.taocms.org/*
 *://*.tbganhuo.com/*
@@ -60460,7 +60459,6 @@ pytest>=7.0.0
 *://tw.phonecardsoftware.com/*
 *://ub4.com/*
 *://ubuntuqa.com/*
-*://ukcarbulbs.com/*
 *://union-click.jd.com/*
 *://uqseo.com/*
 *://wap.yesky.com/*
@@ -60621,7 +60619,6 @@ pytest>=7.0.0
 *://www.hui-chao.com/*
 *://www.hwupsd.com/*
 *://www.i5seo.com/*
-*://www.icangshu111.com/*
 *://www.icode9.com/*
 *://www.ihantian.com/*
 *://www.il-shop.cn/*
@@ -60789,7 +60786,6 @@ pytest>=7.0.0
 *://www.yuedidai.com/*
 *://www.yunpanjingling.com/*
 *://www.yunsijia.com/*
-*://www.zalou.cn/*
 *://www.zaojiance.net/*
 *://www.zgxnjc.com/*
 *://www.zhangshengrong.com/*
