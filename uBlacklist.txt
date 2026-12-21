@@ -1,4 +1,4 @@
-! Last modified: 2026-12-15 20:16:54 +0800
+! Last modified: 2026-12-22 06:46:11 +0800
 *://*.001553.cn/*
 *://*.003zuqiu.com/*
 *://*.005i.com/*
@@ -608,7 +608,6 @@
 *://*.360wiki.ru/*
 *://*.360xt.cn/*
 *://*.360yasuo.cn/*
-*://*.361shipin.com/*
 *://*.361t.org/*
 *://*.36457.cn/*
 *://*.365dxpt.com/*
@@ -9547,7 +9546,6 @@
 *://*.shsjgy.cn/*
 *://*.shsjing.com/*
 *://*.shsuny.cn/*
-*://*.shtaxi.com/*
 *://*.shtianbao.com/*
 *://*.shtrimen.com/*
 *://*.shtuniu.com/*
@@ -10479,7 +10477,6 @@
 *://*.tpofy.com/*
 *://*.tpst.com.cn/*
 *://*.tpw4qed.cn/*
-*://*.tpyyes.com/*
 *://*.tqcc.cc/*
 *://*.tqlq6b6.cn/*
 *://*.tra-loi-cau-hoi-phat-trien-web.com/*
@@ -13148,7 +13145,6 @@
 *://gdto.cc/*
 *://getm4.aiyanqing.com/*
 *://gfgyyq.com/*
-*://ggchewl.com/*
 *://ggzzdlm.com/*
 *://ghcc.cc/*
 *://giskaa.com/*
@@ -13244,7 +13240,6 @@
 *://igotojapan.com/*  
 *://ihkcar.com/*
 *://iknow.baidu.com/search?word=*
-*://ilvruan.com/*
 *://ima.qq.com/create/*
 *://immobiliarestella.com/*  
 *://in.gsyyq.com/*
@@ -14282,7 +14277,6 @@
 *://www.cambridgeesolchina.org/*
 *://www.can-linx.com/*  
 *://www.cangkool.com/*  
-*://www.cangningmucai.com/*
 *://www.cangshuzhijia.com/
 *://www.caogenbj.com/*
 *://www.captainbed.net/*
@@ -15033,7 +15027,6 @@
 *://www.quceo.com/*  
 *://www.querythreads.com/*
 *://www.qwe1234.com/*
-*://www.qxqpw.net/*
 *://www.qyqyxx.com/*  
 *://www.qyxychem.com/*  
 *://www.rcmdc.com.ua/*  
@@ -15204,7 +15197,6 @@
 *://www.torrent-outpost.com/*  
 *://www.totallysealed.com/*  
 *://www.toutiao.com/*
-*://www.tpyyes.com/*
 *://www.tqhnet.com/*
 *://www.transcend.co.za/*  
 *://www.tresunchem.com/*  
@@ -15439,7 +15431,6 @@
 *://www.yumosh.com/*  
 *://www.yunmeibeijing.com/*
 *://www.yunpanjingling.com/*
-*://www.yunsijia.com/*
 *://www.yuntue.com/*  
 *://www.yutongrate.com/*  
 *://www.yuxi99.com/*  
