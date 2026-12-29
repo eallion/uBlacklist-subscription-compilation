@@ -63933,7 +63933,6 @@ pytest>=7.0.0
 *://www.iodraw.com/blog/*
 *://*.ziyuanlm.com/*
 *://developer.aliyun.com/*
-*://*.hqyman.cn/*
 *://*.021east.com/*
 *://*.0714news.com/*
 *://*.1024sou.com/*
@@ -64227,7 +64226,6 @@ pytest>=7.0.0
 *://*.qpb2b.com/*
 *://*.qu-qu.net/*
 *://*.qumiaodong.com/*
-*://*.qunkong.com.cn/*
 *://*.qwbkw.com/*
 *://*.qyyd5g.top/*
 *://*.raysync.cn/*
@@ -64262,7 +64260,6 @@ pytest>=7.0.0
 *://*.sohoblink.com/*
 *://*.soinside.com/*
 *://*.sportsoho.com/*
-*://*.squadguide.net/*
 *://*.sshce.com/*
 *://*.storagereview.com/*
 *://*.sufangxu.cn/*

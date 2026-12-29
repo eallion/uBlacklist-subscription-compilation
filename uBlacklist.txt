@@ -1,4 +1,4 @@
-! Last modified: 2026-12-22 06:46:11 +0800
+! Last modified: 2026-12-29 08:19:38 +0800
 *://*.001553.cn/*
 *://*.003zuqiu.com/*
 *://*.005i.com/*
@@ -5342,7 +5342,6 @@
 *://*.hqh6d4m.cn/*
 *://*.hqshenghuo.com/*
 *://*.hqtqp.com/*
-*://*.hqyman.cn/*
 *://*.hr65.cn/*
 *://*.hrb333.com/*
 *://*.hrblongtai.com/*
@@ -8740,7 +8739,6 @@
 *://*.quinsaatbookeepingandtax.buzz/*
 *://*.quizgecko.com/*
 *://*.qumiaodong.com/*
-*://*.qunkong.com.cn/*
 *://*.quwaifu.com/*
 *://*.quweiso.com/*
 *://*.quwjjlj.cn/*
@@ -9840,7 +9838,6 @@
 *://*.sqlite.in/*
 *://*.sqn8.cn/*
 *://*.sqp.buzz/*
-*://*.squadguide.net/*
 *://*.sqwudong.com/*
 *://*.sr-sc.com/*
 *://*.sr0csj.cn/*
